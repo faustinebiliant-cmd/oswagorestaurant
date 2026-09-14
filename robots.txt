@@ -1,0 +1,14 @@
+# robots.txt
+# OSWAGO RESTAURANT
+
+User-agent: *
+Allow: /
+Disallow: /images/
+Disallow: /js/
+Disallow: /assets/
+
+# Sitemap location
+Sitemap: https://oswago-restaurant-7d67d.web.app/sitemap.xml   ← CHANGE THIS!
+
+# Crawl delay for large sites
+Crawl-delay: 2

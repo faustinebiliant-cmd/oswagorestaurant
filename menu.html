@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     OSWAGO RESTAURANT - Menu Page (menu.html)
+     ============================================================
+     This page displays all menu items grouped by categories.
+     All item names are in English for easy understanding.
+     ============================================================ -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- PRIMARY SEO -->
+    <title>OSWAGO RESTAURANT Menu - Authentic Tanzanian Cuisine | Kigamboni, Dar es Salaam</title>
+    <meta name="description" content="Explore our authentic Tanzanian menu at OSWAGO RESTAURANT in Kigamboni, Dar es Salaam. Featuring Grilled Beef, Fish in Coconut Curry, Chicken Curry, fresh bakery items, and more." />
+    <meta name="keywords" content="Tanzanian menu Dar es Salaam, OSWAGO Restaurant menu, authentic Tanzanian dishes, grilled beef, fish curry, Kigamboni restaurant menu" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <meta name="author" content="OSWAGO RESTAURANT" />
+    <meta name="geo.region" content="TZ" />
+    <meta name="geo.placename" content="Dar es Salaam" />
+    <meta name="geo.position" content="-6.863032611760531;39.314650692986824" />
+    <meta name="ICBM" content="-6.863032611760531, 39.314650692986824" />
+    
+    <!-- OPEN GRAPH TAGS -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://oswago-restaurant-7d67d.web.app/menu.html" />
+    <meta property="og:title" content="OSWAGO RESTAURANT Menu - Authentic Tanzanian Cuisine" />
+    <meta property="og:description" content="Explore our authentic Tanzanian menu at OSWAGO RESTAURANT. Featuring Grilled Beef, Fish in Coconut Curry, Chicken Curry, and fresh bakery items." />
+    <meta property="og:image" content="https://oswago-restaurant-7d67d.web.app/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="OSWAGO RESTAURANT" />
+    <meta property="og:locale" content="en_TZ" />
+    
+    <!-- TWITTER CARD TAGS -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://oswago-restaurant-7d67d.web.app/menu.html" />
+    <meta name="twitter:title" content="OSWAGO RESTAURANT Menu - Authentic Tanzanian Cuisine" />
+    <meta name="twitter:description" content="Explore our authentic Tanzanian menu at OSWAGO RESTAURANT in Kigamboni, Dar es Salaam." />
+    <meta name="twitter:image" content="https://oswago-restaurant-7d67d.web.app/images/og-image.jpg" />
+    
+    <!-- CANONICAL TAG -->
+    <link rel="canonical" href="https://oswago-restaurant-7d67d.web.app/menu.html" />
+    
+    <!-- FAVICON -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    
+    <!-- PERFORMANCE OPTIMIZATIONS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    
+    <!-- JSON-LD STRUCTURED DATA -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Menu",
+      "name": "OSWAGO RESTAURANT Menu",
+      "description": "Authentic Tanzanian cuisine menu featuring Main Dishes, Bakery items, Drinks, and Desserts.",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Grilled Beef",
+          "description": "Grilled beef served with Ugali, fresh Kachumbari, and spicy chili sauce"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Fish in Coconut Curry",
+          "description": "Fresh grilled fish in rich coconut curry sauce, served with steamed rice"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Chicken Curry",
+          "description": "Tender chicken in aromatic curry sauce with potatoes, served with Chapati"
+        }
+      ]
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://oswago-restaurant-7d67d.web.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Menu",
+          "item": "https://oswago-restaurant-7d67d.web.app/menu.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- ==========================================================
+    SECTION 1: NAVIGATION
+    ========================================================== -->
+    <header class="main-header" role="banner">
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="logo">
+                <a href="index.html" aria-label="OSWAGO RESTAURANT Home">
+                    <span class="logo-text">OSWAGO</span>
+                    <span class="logo-sub">RESTAURANT</span>
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="index.html" class="nav-link" role="menuitem">Home</a></li>
+                <li role="none"><a href="menu.html" class="nav-link active" role="menuitem">Menu</a></li>
+                <li role="none"><a href="reservation.html" class="nav-link" role="menuitem">Reservation</a></li>
+                <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ==========================================================
+    SECTION 2: HERO - Image #16: Cocktail Hero
+    ========================================================== -->
+    <section class="page-hero" aria-labelledby="page-hero-title">
+        <div class="page-hero-container">
+            <img 
+                src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=1200&h=400&fit=crop&crop=center"
+                alt="OSWAGO Restaurant menu - beautiful cocktail with fresh garnishes" 
+                class="page-hero-image"
+                loading="lazy"
+            />
+            <div class="page-hero-content">
+                <h1 id="page-hero-title" class="page-hero-title">Our Menu</h1>
+                <p class="page-hero-subtitle">Authentic Tanzanian flavors from Kigamboni</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================
+SECTION 3: MENU CATEGORIES
+========================================================== -->
+<!-- This section displays all menu items grouped by category. -->
+<!-- NOTE: "Order Now" and "Order" buttons have been removed as requested. -->
+<section class="full-menu-section" aria-labelledby="full-menu-title">
+    <div class="container">
+
+        <!-- ==========================================================
+        CATEGORY 1: MAIN DISHES - 4 Items
+        ========================================================== -->
+        <div class="menu-category">
+            <h2 class="category-title">Main Dishes</h2>
+            <p class="category-description">Hearty and flavorful Tanzanian specialties</p>
+            
+            <div class="full-menu-grid">
+                <!-- Image #17: Grilled Beef -->
+                <div class="menu-card" data-delay="0">
+                    <img 
+                        src="https://images.unsplash.com/photo-1546964124-0cce460f38ef?w=500&h=350&fit=crop&crop=center"
+                        alt="Grilled beef with Ugali and Kachumbari salad" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Grilled Beef</h3>
+                        <p class="menu-card-description">Grilled beef served with Ugali, fresh Kachumbari, and spicy chili sauce</p>
+                    </div>
+                </div>
+                <!-- Image #18: Fish in Coconut Curry -->
+                <div class="menu-card" data-delay="1">
+                    <img 
+                        src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=500&h=350&fit=crop&crop=center"
+                        alt="Grilled fish in coconut curry sauce served with rice" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Fish in Coconut Curry</h3>
+                        <p class="menu-card-description">Fresh grilled fish in rich coconut curry sauce, served with steamed rice</p>
+                    </div>
+                </div>
+                <!-- Image #19: Chicken Curry -->
+                <div class="menu-card" data-delay="2">
+                    <img 
+                        src="images/menu-3.jpg.jpg"
+                        alt="Chicken curry" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Chicken Curry</h3>
+                        <p class="menu-card-description">Tender chicken in aromatic curry sauce with potatoes, served with Chapati</p>
+                    </div>
+                </div>
+                <!-- Image #20: Roasted Goat -->
+                <div class="menu-card" data-delay="3">
+                    <img 
+                        src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&h=350&fit=crop&crop=center"
+                        alt="Roasted goat meat with traditional spices" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Roasted Goat</h3>
+                        <p class="menu-card-description">Slow-roasted goat meat with traditional spices, served with Ugali</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================================
+        CATEGORY 2: BAKERY - 4 Items
+        ========================================================== -->
+        <div class="menu-category">
+            <h2 class="category-title">Bakery</h2>
+            <p class="category-description">Freshly baked traditional Tanzanian treats</p>
+            
+            <div class="full-menu-grid">
+                <!-- Image #21: Sesame Bread -->
+                <div class="menu-card" data-delay="4">
+                    <img 
+                        src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500&h=350&fit=crop&crop=center"
+                        alt="Freshly baked sesame bread" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Sesame Bread</h3>
+                        <p class="menu-card-description">Traditional Tanzanian sesame bread, soft and aromatic, baked fresh daily</p>
+                    </div>
+                </div>
+                <!-- Image #22: Coconut Rice Cakes -->
+                <div class="menu-card" data-delay="5">
+                    <img 
+                        src="images/menu-7.jpg.webp"
+                        alt="Coconut rice" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Coconut Rice Cakes</h3>
+                        <p class="menu-card-description">Crispy outside, soft inside coconut rice cakes with cardamom</p>
+                    </div>
+                </div>
+                <!-- Image #23: East African Doughnuts -->
+                <div class="menu-card" data-delay="6">
+                    <img 
+                        src="images/menu-8.jpg.jpg"
+                        alt="East African doughnuts" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">East African Doughnuts</h3>
+                        <p class="menu-card-description">Light and fluffy East African doughnuts, perfect with Spiced Milk Tea</p>
+                    </div>
+                </div>
+                <!-- Image #24: Coconut & Peanut Bites -->
+                <div class="menu-card" data-delay="7">
+                    <img 
+                        src="images/menu-9.jpg.jfif"
+                        alt="Coconut and peanut sweet bites" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Coconut & Peanut Bites</h3>
+                        <p class="menu-card-description">Sweet coconut and peanut bites, a traditional East African treat</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================================
+        CATEGORY 3: DRINKS - 4 Items
+        ========================================================== -->
+        <div class="menu-category">
+            <h2 class="category-title">Drinks</h2>
+            <p class="category-description">Refreshing beverages to complement your meal</p>
+            
+            <div class="full-menu-grid">
+                <!-- Image #25: Spiced Milk Tea -->
+                <div class="menu-card" data-delay="8">
+                    <img 
+                        src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&h=350&fit=crop&crop=center"
+                        alt="Traditional Tanzanian spiced tea" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Spiced Milk Tea</h3>
+                        <p class="menu-card-description">Traditional Tanzanian spiced tea with fresh milk and ginger</p>
+                    </div>
+                </div>
+                <!-- Image #26: Ginger & Honey Drink -->
+                <div class="menu-card" data-delay="9">
+                    <img 
+                        src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=500&h=350&fit=crop&crop=center"
+                        alt="Refreshing ginger drink with honey and lemon" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Ginger & Honey Drink</h3>
+                        <p class="menu-card-description">Refreshing ginger drink with honey, lemon, and ice</p>
+                    </div>
+                </div>
+                <!-- Image #27: Fresh Mango Juice -->
+                <div class="menu-card" data-delay="10">
+                    <img 
+                        src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=500&h=350&fit=crop&crop=center"
+                        alt="Fresh mango juice" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Fresh Mango Juice</h3>
+                        <p class="menu-card-description">Fresh mango juice, chilled and refreshing</p>
+                    </div>
+                </div>
+                <!-- Image #28: Local Sodas -->
+                <div class="menu-card" data-delay="11">
+                    <img 
+                        src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=500&h=350&fit=crop&crop=center"
+                        alt="Local Tanzanian sodas" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Local Sodas</h3>
+                        <p class="menu-card-description">Stoney, Krest, or Kilimanjaro - classic Tanzanian refreshments</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================================
+        CATEGORY 4: DESSERTS - 4 Items
+        ========================================================== -->
+        <div class="menu-category">
+            <h2 class="category-title">Desserts</h2>
+            <p class="category-description">Sweet endings to your dining experience</p>
+            
+            <div class="full-menu-grid">
+                <!-- Image #29: Fresh Fruit Platter -->
+                <div class="menu-card" data-delay="12">
+                    <img 
+                        src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=500&h=350&fit=crop&crop=center"
+                        alt="Fresh tropical fruit platter" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Fresh Fruit Platter</h3>
+                        <p class="menu-card-description">Seasonal tropical fruits with honey and mint</p>
+                    </div>
+                </div>
+                <!-- Image #30: Coconut Rice Pudding -->
+                <div class="menu-card" data-delay="13">
+                    <img 
+                        src="images/menu-15.jpg.jpg"
+                        alt="Coconut and cardamom rice cake" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Coconut Rice Pudding</h3>
+                        <p class="menu-card-description">Warm coconut and cardamom rice cake</p>
+                    </div>
+                </div>
+                <!-- Image #31: Apple Pudding -->
+                <div class="menu-card" data-delay="14">
+                    <img 
+                        src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=500&h=350&fit=crop&crop=center"
+                        alt="Apple pudding with vanilla sauce" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Apple Pudding</h3>
+                        <p class="menu-card-description">Apple pudding with vanilla sauce, a comforting dessert</p>
+                    </div>
+                </div>
+                <!-- Image #32: Coconut Sweet Bites -->
+                <div class="menu-card" data-delay="15">
+                    <img 
+                        src="images/menu-17.jpg.jpg"
+                        alt="Coconut sweet bites" 
+                        class="menu-card-image"
+                        loading="lazy"
+                    />
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Coconut Sweet Bites</h3>
+                        <p class="menu-card-description">Sweet coconut bites with a hint of cardamom</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+   
+<!-- ==========================================================
+SECTION 5: FOOTER
+    ========================================================== -->
+    <footer class="main-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">OSWAGO</div>
+                    <p class="footer-tagline">Authentic Tanzanian Flavors from Kigamboni</p>
+                    <p class="footer-credit">Designed for OSWAGO RESTAURANT</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="reservation.html">Reservation</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <span class="footer-contact-icon">📍</span>
+                            <span>123 Kigamboni Beach Road, Kigamboni, Dar es Salaam, Tanzania</span>
+                        </li>
+                        <li>
+                            <span class="footer-contact-icon">📞</span>
+                            <a href="tel:+255750825721">+255 750 825 721</a>
+                        </li>
+                        <li>
+                            <span class="footer-contact-icon">✉️</span>
+                            <a href="mailto:info@oswagorestaurant.com">faustinebiliant@gmail.com</a>
+                        </li>
+                        <li>
+                            <span class="footer-contact-icon">🕐</span>
+                            <span>Mon-Thu: 11AM-10PM | Fri-Sat: 11AM-11PM | Sun: 12PM-9PM</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><span aria-hidden="true">📘</span> Facebook</a>
+                        <a href="#" aria-label="Instagram"><span aria-hidden="true">📸</span> Instagram</a>
+                        <a href="#" aria-label="Twitter"><span aria-hidden="true">🐦</span> Twitter</a>
+                        <a href="#" aria-label="YouTube"><span aria-hidden="true">▶️</span> YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 OSWAGO RESTAURANT. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
