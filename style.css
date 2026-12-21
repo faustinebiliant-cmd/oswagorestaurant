@@ -1,6 +1,24 @@
-/* ============================================================
-   OSWAGO RESTAURANT - style.css
-   ============================================================ */
+/* Oswago Restaurant - Styles: colours, layout and phone sizes for every page */
+
+/* ----- LINE ICONS (images/icons.svg): as big as the text around them, in its colour ----- */
+.icon {
+    width: 1em;
+    height: 1em;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vertical-align: -0.125em;
+}
+
+.feature-icon,
+.contact-icon,
+.reservation-contact-icon,
+.contact-info-icon {
+    color: var(--color-primary);
+    line-height: 1;
+}
 
 :root {
     /* ----- COLORS ----- */
@@ -752,7 +770,7 @@ ul {
 
 .contact-info-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: var(--spacing-lg);
 }
 
@@ -817,46 +835,6 @@ ul {
 .form-intro {
     color: var(--color-gray);
     margin-bottom: var(--spacing-lg);
-}
-
-.social-connect-section {
-    padding: var(--spacing-xl) 0;
-}
-
-.social-connect-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: var(--spacing-lg);
-    max-width: 800px;
-    margin: 0 auto;
-}
-
-.social-connect-link {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: var(--spacing-lg);
-    background: var(--color-white);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-sm);
-    transition: all var(--transition-medium);
-    color: var(--color-dark-gray);
-}
-
-.social-connect-link:hover {
-    transform: translateY(-8px);
-    box-shadow: var(--shadow-lg);
-    color: var(--color-primary);
-}
-
-.social-connect-icon {
-    font-size: 2.5rem;
-    margin-bottom: var(--spacing-sm);
-}
-
-.social-connect-name {
-    font-weight: 600;
-    font-size: var(--font-size-medium);
 }
 
 /* ==========================================================
@@ -927,6 +905,38 @@ ul {
     font-weight: bold;
 }
 
+/* the small red note under a field that is not right (js/forms.js adds it) */
+.error-message {
+    color: #DC2626;
+    font-size: var(--font-size-small);
+    margin-top: var(--spacing-xs);
+}
+
+/* the hidden box that catches spam robots: people never see it */
+.form-trap {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+form[hidden] {
+    display: none;
+}
+
+/* ----- PAGE NOT FOUND (404.html) ----- */
+.not-found {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-lg);
+    text-align: center;
+}
+
 /* ==========================================================
    FOOTER
    ========================================================== */
@@ -947,7 +957,7 @@ ul {
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 2fr 1fr 1.5fr 1fr;
+    grid-template-columns: 1.5fr 1fr 1.5fr;
     gap: var(--spacing-xl);
     margin-bottom: var(--spacing-lg);
 }
@@ -974,8 +984,7 @@ ul {
 }
 
 .footer-links h4,
-.footer-contact h4,
-.footer-social h4 {
+.footer-contact h4 {
     color: var(--color-footer-text);
     font-family: var(--font-heading);
     font-size: var(--font-size-medium);
@@ -1017,21 +1026,6 @@ ul {
     min-width: 20px;
 }
 
-.social-icons {
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-sm);
-}
-
-.social-icons a {
-    color: var(--color-footer-link);
-    transition: color var(--transition-fast);
-}
-
-.social-icons a:hover {
-    color: var(--color-footer-hover);
-}
-
 .footer-bottom {
     border-top: 1px solid var(--color-footer-border);
     padding-top: var(--spacing-md);
@@ -1039,36 +1033,6 @@ ul {
     color: var(--color-footer-link);
     font-size: var(--font-size-small);
 }
-
-/* ==========================================================
-   ANIMATIONS
-   ========================================================== */
-.fade-up {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-}
-
-.fade-up.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-.fade-up.delay-1 { transition-delay: 0.05s; }
-.fade-up.delay-2 { transition-delay: 0.1s; }
-.fade-up.delay-3 { transition-delay: 0.15s; }
-.fade-up.delay-4 { transition-delay: 0.2s; }
-.fade-up.delay-5 { transition-delay: 0.25s; }
-.fade-up.delay-6 { transition-delay: 0.3s; }
-.fade-up.delay-7 { transition-delay: 0.35s; }
-.fade-up.delay-8 { transition-delay: 0.4s; }
-.fade-up.delay-9 { transition-delay: 0.45s; }
-.fade-up.delay-10 { transition-delay: 0.5s; }
-.fade-up.delay-11 { transition-delay: 0.55s; }
-.fade-up.delay-12 { transition-delay: 0.6s; }
-.fade-up.delay-13 { transition-delay: 0.65s; }
-.fade-up.delay-14 { transition-delay: 0.7s; }
-.fade-up.delay-15 { transition-delay: 0.75s; }
 
 /* ==========================================================
    RESPONSIVE: TABLETS (768px and up)
@@ -1135,15 +1099,11 @@ ul {
     }
     
     .contact-info-grid {
-        grid-template-columns: repeat(4, 1fr);
-    }
-    
-    .social-connect-grid {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(3, 1fr);
     }
     
     .footer-grid {
-        grid-template-columns: 2fr 1fr 1.5fr 1fr;
+        grid-template-columns: 1.5fr 1fr 1.5fr;
     }
     
     .hero-title {
@@ -1377,10 +1337,6 @@ ul {
         padding: var(--spacing-md) !important;
     }
     
-    .social-connect-grid {
-        grid-template-columns: repeat(2, 1fr) !important;
-    }
-    
     /* ----- FOOTER (Mobile) ----- */
     .footer-grid {
         grid-template-columns: 1fr !important;
@@ -1395,10 +1351,6 @@ ul {
     
     .footer-contact-list {
         text-align: center !important;
-    }
-    
-    .social-icons {
-        align-items: center !important;
     }
     
     /* ----- PAGE HERO (Mobile) ----- */
@@ -1488,8 +1440,7 @@ ul {
     }
     
     .footer-links h4,
-    .footer-contact h4,
-    .footer-social h4 {
+    .footer-contact h4 {
         font-size: var(--font-size-medium) !important;
         margin-bottom: var(--spacing-sm) !important;
     }
@@ -1505,10 +1456,6 @@ ul {
     .footer-contact-list li {
         font-size: 0.8rem !important;
         margin-bottom: var(--spacing-xs) !important;
-    }
-    
-    .social-icons a {
-        font-size: 0.85rem !important;
     }
     
     .footer-bottom {
@@ -1574,18 +1521,6 @@ ul {
     .contact-info-note {
         font-size: 0.75rem !important;
     }
-
-    /* ----- HIDE CONNECT WITH US ON PHONE (Contact Page Only) ----- */
-    .contact-page .social-connect-section,
-    .social-connect-section {
-        display: none !important;
-        visibility: hidden !important;
-        opacity: 0 !important;
-        height: 0 !important;
-        padding: 0 !important;
-        margin: 0 !important;
-        overflow: hidden !important;
-    }
     
     /* ----- MAP - SHORTER ON MOBILE ----- */
     .map-form-grid {
@@ -1642,116 +1577,6 @@ ul {
     
     .form-group textarea {
         min-height: 80px !important;
-    }
-    
-    /* ----- SOCIAL CONNECT SECTION ----- */
-    .social-connect-section {
-        padding: 1.5rem 0 !important;
-    }
-    
-    .social-connect-section .section-title {
-        font-size: 1.5rem !important;
-    }
-    
-    .social-connect-section .section-subtitle {
-        font-size: 0.9rem !important;
-    }
-    
-    .social-connect-grid {
-        grid-template-columns: 1fr 1fr !important;
-        gap: 0.8rem !important;
-        max-width: 100% !important;
-    }
-    
-    .social-connect-link {
-        padding: 0.8rem !important;
-    }
-    
-    .social-connect-icon {
-        font-size: 1.8rem !important;
-        margin-bottom: 0.2rem !important;
-    }
-    
-    .social-connect-name {
-        font-size: 0.85rem !important;
-    }
-    
-    .social-connect-handle {
-        font-size: 0.7rem !important;
-    }
-       
-    /* ----- SOCIAL CONNECT - LIST LAYOUT (Phone Only) ----- */
-    .social-connect-section {
-        padding: 1.5rem 0 !important;
-    }
-    
-    .social-connect-section .section-title {
-        font-size: 1.3rem !important;
-        margin-bottom: 0.2rem !important;
-    }
-    
-    .social-connect-section .section-subtitle {
-        font-size: 0.8rem !important;
-        margin-bottom: 1rem !important;
-    }
-    
-    .social-connect-grid {
-        display: flex !important;
-        flex-direction: column !important;
-        gap: 0.3rem !important;
-        max-width: 100% !important;
-        padding: 0 !important;
-    }
-    
-    .social-connect-link {
-        display: flex !important;
-        align-items: center !important;
-        gap: 0.8rem !important;
-        padding: 0.6rem 0.8rem !important;
-        background: var(--color-light-gray) !important;
-        border-radius: 8px !important;
-        text-decoration: none !important;
-        transition: background 0.3s ease !important;
-    }
-    
-    .social-connect-link:hover {
-        background: #E5E7EB !important;
-    }
-    
-    .social-connect-icon {
-        font-size: 1.3rem !important;
-        min-width: 30px !important;
-        text-align: center !important;
-        margin-bottom: 0 !important;
-    }
-    
-    .social-connect-name {
-        font-size: 0.85rem !important;
-        font-weight: 600 !important;
-        color: var(--color-dark-gray) !important;
-    }
-    
-    .social-connect-handle {
-        font-size: 0.7rem !important;
-        color: var(--color-gray) !important;
-        display: block !important;
-        margin-left: 0 !important;
-    }
-    
-    /* Alternative: If you want handle on same line with smaller text */
-    .social-connect-link {
-        flex-wrap: wrap !important;
-    }
-    
-    .social-connect-link .social-connect-name {
-        flex: 1 !important;
-    }
-    
-    .social-connect-link .social-connect-handle {
-        width: 100% !important;
-        padding-left: 38px !important;
-        font-size: 0.65rem !important;
-        margin-top: -0.2rem !important;
     }
 }
 

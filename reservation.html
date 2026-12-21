@@ -1,11 +1,5 @@
 <!DOCTYPE html>
-<!-- ============================================================
-     OSWAGO RESTAURANT - Reservation Page (reservation.html)
-     ============================================================
-     This is the reservation/booking page where customers can
-     book a table online at OSWAGO RESTAURANT.
-     Built with HTML5, CSS3, and Vanilla JavaScript.
-     ============================================================ -->
+<!-- Oswago Restaurant - Reservation: the book-a-table form and phone, address and hours -->
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
@@ -121,7 +115,7 @@
     </header>
 
     <!-- ==========================================================
-    SECTION 2: HERO - Image #15: Reservation Hero
+    SECTION 2: HERO
     ========================================================== -->
     <section class="page-hero" aria-labelledby="page-hero-title">
         <div class="page-hero-container">
@@ -166,7 +160,7 @@
                             type="tel" 
                             id="reservationPhone" 
                             name="phone" 
-                            placeholder="+255 123 456 789" 
+                            placeholder="07XXXXXXXX" 
                             required 
                             aria-required="true"
                         />
@@ -199,7 +193,7 @@
                             id="reservationPeople" 
                             name="people" 
                             min="1" 
-                            max="999" 
+                            max="100" 
                             placeholder="Enter number of guests" 
                             required 
                             aria-required="true"
@@ -214,6 +208,10 @@
                             placeholder="Any dietary requirements, allergies, or special requests..."
                         ></textarea>
                     </div>
+                    <div class="form-trap" aria-hidden="true">
+                        <label for="reservationWebsite">Leave this box empty</label>
+                        <input type="text" id="reservationWebsite" name="website" tabindex="-1" autocomplete="off" />
+                    </div>
                     <button type="submit" class="btn btn-primary btn-block">Book Now</button>
                 </form>
             </div>
@@ -227,19 +225,19 @@
         <div class="container">
             <div class="reservation-contact-grid">
                 <div class="reservation-contact-card">
-                    <div class="reservation-contact-icon">📞</div>
+                    <div class="reservation-contact-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#phone"></use></svg></div>
                     <h3>Call Us</h3>
-                    <p><a href="tel:+255123456789">+255 123 456 789</a></p>
+                    <p><a href="tel:+255750825721">+255 750 825 721</a></p>
                     <p class="reservation-contact-note">Prefer to book by phone? We're happy to help!</p>
                 </div>
                 <div class="reservation-contact-card">
-                    <div class="reservation-contact-icon">📍</div>
+                    <div class="reservation-contact-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#pin"></use></svg></div>
                     <h3>Visit Us</h3>
                     <p>123 Kigamboni Beach Road</p>
                     <p>Kigamboni, Dar es Salaam, Tanzania</p>
                 </div>
                 <div class="reservation-contact-card">
-                    <div class="reservation-contact-icon">🕐</div>
+                    <div class="reservation-contact-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#clock"></use></svg></div>
                     <h3>Opening Hours</h3>
                     <p>Mon-Thu: 11AM - 10PM</p>
                     <p>Fri-Sat: 11AM - 11PM</p>
@@ -249,8 +247,8 @@
         </div>
     </section>
 
-   <!-- ==========================================================
-SECTION 8: FOOTER
+    <!-- ==========================================================
+    SECTION 8: FOOTER
     ========================================================== -->
     <footer class="main-footer" role="contentinfo">
         <div class="container">
@@ -273,31 +271,18 @@ SECTION 8: FOOTER
                     <h4>Contact Us</h4>
                     <ul class="footer-contact-list">
                         <li>
-                            <span class="footer-contact-icon">📍</span>
+                            <span class="footer-contact-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#pin"></use></svg></span>
                             <span>123 Kigamboni Beach Road, Kigamboni, Dar es Salaam, Tanzania</span>
                         </li>
                         <li>
-                            <span class="footer-contact-icon">📞</span>
+                            <span class="footer-contact-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#phone"></use></svg></span>
                             <a href="tel:+255750825721">+255 750 825 721</a>
                         </li>
                         <li>
-                            <span class="footer-contact-icon">✉️</span>
-                            <a href="mailto:info@oswagorestaurant.com">faustinebiliant@gmail.com</a>
-                        </li>
-                        <li>
-                            <span class="footer-contact-icon">🕐</span>
+                            <span class="footer-contact-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#clock"></use></svg></span>
                             <span>Mon-Thu: 11AM-10PM | Fri-Sat: 11AM-11PM | Sun: 12PM-9PM</span>
                         </li>
                     </ul>
-                </div>
-                <div class="footer-social">
-                    <h4>Follow Us</h4>
-                    <div class="social-icons">
-                        <a href="#" aria-label="Facebook"><span aria-hidden="true">📘</span> Facebook</a>
-                        <a href="#" aria-label="Instagram"><span aria-hidden="true">📸</span> Instagram</a>
-                        <a href="#" aria-label="Twitter"><span aria-hidden="true">🐦</span> Twitter</a>
-                        <a href="#" aria-label="YouTube"><span aria-hidden="true">▶️</span> YouTube</a>
-                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
@@ -306,8 +291,8 @@ SECTION 8: FOOTER
         </div>
     </footer>
 
-
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-<script src="script.js"></script>
+    <script src="js/forms.js"></script>
+    <script src="js/site.js"></script>
 </body>
 </html>

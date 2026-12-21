@@ -1,11 +1,5 @@
 <!DOCTYPE html>
-<!-- ============================================================
-     OSWAGO RESTAURANT - Contact Page (contact.html)
-     ============================================================
-     This page provides contact information, business hours,
-     location map, and a contact form for customer inquiries.
-     Built with HTML5, CSS3, and Vanilla JavaScript.
-     ============================================================ -->
+<!-- Oswago Restaurant - Contact: phone, address, hours, map and the message form -->
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
@@ -13,8 +7,8 @@
     
     <!-- PRIMARY SEO -->
     <title>Contact OSWAGO RESTAURANT | Kigamboni, Dar es Salaam</title>
-    <meta name="description" content="Contact OSWAGO RESTAURANT in Kigamboni, Dar es Salaam. Find our address, phone number, email, business hours, and send us a message for inquiries or reservations." />
-    <meta name="keywords" content="contact OSWAGO Restaurant, restaurant phone number Dar es Salaam, Kigamboni restaurant contact, Tanzanian restaurant email, restaurant address Tanzania" />
+    <meta name="description" content="Contact OSWAGO RESTAURANT in Kigamboni, Dar es Salaam. Find our address, phone number, business hours, and send us a message for inquiries or reservations." />
+    <meta name="keywords" content="contact OSWAGO Restaurant, restaurant phone number Dar es Salaam, Kigamboni restaurant contact, Tanzanian restaurant booking, restaurant address Tanzania" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
     <meta name="author" content="OSWAGO RESTAURANT" />
     <meta name="geo.region" content="TZ" />
@@ -26,7 +20,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://oswago-restaurant-7d67d.web.app/contact.html" />
     <meta property="og:title" content="Contact OSWAGO RESTAURANT - Kigamboni, Dar es Salaam" />
-    <meta property="og:description" content="Contact OSWAGO RESTAURANT in Kigamboni, Dar es Salaam. Find our address, phone, email, and business hours." />
+    <meta property="og:description" content="Contact OSWAGO RESTAURANT in Kigamboni, Dar es Salaam. Find our address, phone and business hours." />
     <meta property="og:image" content="https://oswago-restaurant-7d67d.web.app/images/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -37,7 +31,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://oswago-restaurant-7d67d.web.app/contact.html" />
     <meta name="twitter:title" content="Contact OSWAGO RESTAURANT" />
-    <meta name="twitter:description" content="Contact OSWAGO RESTAURANT in Kigamboni, Dar es Salaam. Find our address, phone, email, and business hours." />
+    <meta name="twitter:description" content="Contact OSWAGO RESTAURANT in Kigamboni, Dar es Salaam. Find our address, phone and business hours." />
     <meta name="twitter:image" content="https://oswago-restaurant-7d67d.web.app/images/og-image.jpg" />
     
     <!-- CANONICAL TAG -->
@@ -62,7 +56,7 @@
       "@context": "https://schema.org",
       "@type": "ContactPage",
       "name": "Contact OSWAGO RESTAURANT",
-      "description": "Contact OSWAGO RESTAURANT in Kigamboni, Dar es Salaam. Find our address, phone number, email, and business hours.",
+      "description": "Contact OSWAGO RESTAURANT in Kigamboni, Dar es Salaam. Find our address, phone number and business hours.",
       "url": "https://oswago-restaurant-7d67d.web.app/contact.html",
       "isPartOf": {
         "@type": "Restaurant",
@@ -121,7 +115,7 @@
     </header>
 
     <!-- ==========================================================
-    SECTION 2: HERO - Image #33: Dining with Decoration, No People
+    SECTION 2: HERO
     ========================================================== -->
     <section class="page-hero contact-page-hero" aria-labelledby="page-hero-title">
         <div class="page-hero-container">
@@ -145,28 +139,20 @@
         <div class="container">
             <div class="contact-info-grid">
                 <div class="contact-info-card">
-                    <div class="contact-info-icon">📍</div>
+                    <div class="contact-info-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#pin"></use></svg></div>
                     <h3>Our Address</h3>
                     <p>123 Kigamboni Beach Road</p>
                     <p>Kigamboni, Dar es Salaam</p>
                     <p>Tanzania</p>
                 </div>
                 <div class="contact-info-card">
-                    <div class="contact-info-icon">📞</div>
+                    <div class="contact-info-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#phone"></use></svg></div>
                     <h3>Call Us</h3>
-                    <p><a href="tel:+255123456789">+255 123 456 789</a></p>
-                    <p><a href="tel:+255987654321">+255 987 654 321</a></p>
+                    <p><a href="tel:+255750825721">+255 750 825 721</a></p>
                     <p class="contact-info-note">Available during business hours</p>
                 </div>
                 <div class="contact-info-card">
-                    <div class="contact-info-icon">✉️</div>
-                    <h3>Email Us</h3>
-                    <p><a href="mailto:info@oswagorestaurant.com">info@oswagorestaurant.com</a></p>
-                    <p><a href="mailto:reservations@oswagorestaurant.com">reservations@oswagorestaurant.com</a></p>
-                    <p class="contact-info-note">We reply within 24 hours</p>
-                </div>
-                <div class="contact-info-card">
-                    <div class="contact-info-icon">🕐</div>
+                    <div class="contact-info-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#clock"></use></svg></div>
                     <h3>Opening Hours</h3>
                     <p><strong>Mon - Thu:</strong> 11:00 AM - 10:00 PM</p>
                     <p><strong>Fri - Sat:</strong> 11:00 AM - 11:00 PM</p>
@@ -198,7 +184,8 @@
 ></iframe>
                     </div>
                     <p class="map-address">
-                        📍 123 Kigamboni Beach Road, Kigamboni, Dar es Salaam, Tanzania
+                        <svg class="icon" aria-hidden="true"><use href="images/icons.svg#pin"></use></svg>
+                        123 Kigamboni Beach Road, Kigamboni, Dar es Salaam, Tanzania
                     </p>
                 </div>
                 <div class="contact-form-wrapper">
@@ -228,12 +215,15 @@
                             />
                         </div>
                         <div class="form-group">
-                            <label for="contactPhone">Phone Number</label>
-                            <input 
-                                type="tel" 
-                                id="contactPhone" 
-                                name="phone" 
-                                placeholder="+255 123 456 789"
+                            <label for="contactPhone">Phone Number <span aria-hidden="true"></span></label>
+                            <input
+                                type="tel"
+                                id="contactPhone"
+                                name="phone"
+                                placeholder="07XXXXXXXX"
+                                autocomplete="tel"
+                                required
+                                aria-required="true"
                             />
                         </div>
                         <div class="form-group">
@@ -259,6 +249,10 @@
                                 aria-required="true"
                             ></textarea>
                         </div>
+                        <div class="form-trap" aria-hidden="true">
+                            <label for="contactWebsite">Leave this box empty</label>
+                            <input type="text" id="contactWebsite" name="website" tabindex="-1" autocomplete="off" />
+                        </div>
                         <button type="submit" class="btn btn-primary btn-block">Send Message</button>
                     </form>
                 </div>
@@ -267,39 +261,7 @@
     </section>
 
     <!-- ==========================================================
-    SECTION 5: SOCIAL CONNECT
-    ========================================================== -->
-    <section class="social-connect-section" aria-labelledby="social-connect-title">
-        <div class="container">
-            <h2 id="social-connect-title" class="section-title">Connect With Us</h2>
-            <p class="section-subtitle">Follow us on social media for updates and special offers</p>
-            <div class="social-connect-grid">
-                <a href="#" class="social-connect-link" aria-label="Follow us on Facebook">
-                    <span class="social-connect-icon">📘</span>
-                    <span class="social-connect-name">Facebook</span>
-                    <span class="social-connect-handle">@oswagorestaurant</span>
-                </a>
-                <a href="#" class="social-connect-link" aria-label="Follow us on Instagram">
-                    <span class="social-connect-icon">📸</span>
-                    <span class="social-connect-name">Instagram</span>
-                    <span class="social-connect-handle">@oswagorestaurant</span>
-                </a>
-                <a href="#" class="social-connect-link" aria-label="Follow us on Twitter">
-                    <span class="social-connect-icon">🐦</span>
-                    <span class="social-connect-name">Twitter</span>
-                    <span class="social-connect-handle">@oswagorestaurant</span>
-                </a>
-                <a href="#" class="social-connect-link" aria-label="Follow us on YouTube">
-                    <span class="social-connect-icon">▶️</span>
-                    <span class="social-connect-name">YouTube</span>
-                    <span class="social-connect-handle">OSWAGO Restaurant</span>
-                </a>
-            </div>
-        </div>
-    </section>
-
-   <!-- ==========================================================
-SECTION 8: FOOTER
+    SECTION 8: FOOTER
     ========================================================== -->
     <footer class="main-footer" role="contentinfo">
         <div class="container">
@@ -322,31 +284,18 @@ SECTION 8: FOOTER
                     <h4>Contact Us</h4>
                     <ul class="footer-contact-list">
                         <li>
-                            <span class="footer-contact-icon">📍</span>
+                            <span class="footer-contact-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#pin"></use></svg></span>
                             <span>123 Kigamboni Beach Road, Kigamboni, Dar es Salaam, Tanzania</span>
                         </li>
                         <li>
-                            <span class="footer-contact-icon">📞</span>
+                            <span class="footer-contact-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#phone"></use></svg></span>
                             <a href="tel:+255750825721">+255 750 825 721</a>
                         </li>
                         <li>
-                            <span class="footer-contact-icon">✉️</span>
-                            <a href="mailto:info@oswagorestaurant.com">faustinebiliant@gmail.com</a>
-                        </li>
-                        <li>
-                            <span class="footer-contact-icon">🕐</span>
+                            <span class="footer-contact-icon"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#clock"></use></svg></span>
                             <span>Mon-Thu: 11AM-10PM | Fri-Sat: 11AM-11PM | Sun: 12PM-9PM</span>
                         </li>
                     </ul>
-                </div>
-                <div class="footer-social">
-                    <h4>Follow Us</h4>
-                    <div class="social-icons">
-                        <a href="#" aria-label="Facebook"><span aria-hidden="true">📘</span> Facebook</a>
-                        <a href="#" aria-label="Instagram"><span aria-hidden="true">📸</span> Instagram</a>
-                        <a href="#" aria-label="Twitter"><span aria-hidden="true">🐦</span> Twitter</a>
-                        <a href="#" aria-label="YouTube"><span aria-hidden="true">▶️</span> YouTube</a>
-                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
@@ -355,8 +304,8 @@ SECTION 8: FOOTER
         </div>
     </footer>
 
-
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-<script src="script.js"></script>
+    <script src="js/forms.js"></script>
+    <script src="js/site.js"></script>
 </body>
 </html>
