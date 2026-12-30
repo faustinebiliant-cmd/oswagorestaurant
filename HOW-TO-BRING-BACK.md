@@ -58,5 +58,5 @@ at the bottom **Delete project**. After 30 days everything is gone for good. Thi
 
 ## Also remember
 - All six old Firebase sites were taken down on 30 Dec 2026: oswago-hospital, oswago-restaurant, oswago-store,
-  oswago-dynamic, oswagotech (in faustinebiliant@gmail.com) and this one (in your second Google account).
+  oswago-dynamic, oswagotech (in your usual Google account) and this one (in your second Google account).
   Each one's folder has a file like this.
