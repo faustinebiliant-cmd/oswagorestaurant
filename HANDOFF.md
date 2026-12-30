@@ -2,7 +2,8 @@
 
 ## Live
 - https://oswago-restaurant-7d67d.web.app (Firebase Hosting). Git: github faustinebiliant-cmd/oswagorestaurant, branch main.
-- Live is still the first version (commit 3466e7b) until the step 1 clean-up below is pushed and deployed.
+- **DOWN since 30 Dec 2026** (`firebase hosting:disable`, account biliantjulius@gmail.com). To bring it back see
+  `HOW-TO-BRING-BACK.md`. The Google Business Profile is removed separately by the owner.
 
 ## Built 21 Dec 2026, waits for "push" (step 1: clean-up and quality rules)
 - **Forms fixed:** the Contact form had two submit handlers, so it said "sent" even when sending failed; the Menu
